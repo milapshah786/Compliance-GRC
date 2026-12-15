@@ -6,8 +6,10 @@
 
 Explore my work in security governance, audit preparation and privacy operations.
 
-- [Daily compliance review](https://milapshah786.github.io/Compliance-GRC/trustops.html) — Compare two synthetic evidence snapshots and export the open tasks. Run `node trustops.test.mjs` to reproduce the checks.
-- [Cyber maturity assessment](https://milapshah786.github.io/Compliance-GRC/cyber-maturity.html) — [Graphical report](Cyber-Maturity.pdf) and [Excel register](Cyber-Maturity.xlsx). The evidence review and fictional scoring illustration are separate.
+- [Daily compliance review](https://milapshah786.github.io/Compliance-GRC/trustops.html)  
+  Compare two synthetic evidence snapshots and export the open tasks. Run `node trustops.test.mjs` to reproduce the checks.
+- [Cyber maturity assessment](https://milapshah786.github.io/Compliance-GRC/cyber-maturity.html)  
+  [Graphical report](Cyber-Maturity.pdf) and [Excel register](Cyber-Maturity.xlsx). The evidence review and fictional scoring illustration are separate.
 
 # Compliance and assurance
 
