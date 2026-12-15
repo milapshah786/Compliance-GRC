@@ -1,0 +1,62 @@
+:root{--key:#7fe8ca}
+@media screen{
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{margin:auto;max-width:1260px;padding:0 clamp(20px,5vw,70px) 48px;background:radial-gradient(ellipse 60% 420px at 80% 0%,#14293c,transparent),#080f1b;color:#f1f6ff;font:16px/1.68 "Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body>nav.top{display:flex;align-items:center;gap:8px;padding:22px 0;border-bottom:1px solid #263649;flex-wrap:wrap;font-size:14px;margin-bottom:0}
+.top .brand{font-size:18px;letter-spacing:-.5px;color:white;display:flex;align-items:center;gap:12px;margin-right:auto;font-weight:700}
+.brand svg{width:34px;height:34px}
+.top a{font-weight:550;line-height:1.4;padding:9px 12px;text-decoration:none;color:#bfcbde;border-radius:9px}
+.top a:first-child{padding-left:0}
+.top [aria-current],.top a:hover{color:var(--key);background:#ffffff0b}
+.top a:last-child{border:1px solid #354559;margin-left:8px}
+h1,h2,h3{font-family:"Inter","Segoe UI",system-ui,sans-serif;text-wrap:balance;font-weight:650;line-height:1.14;letter-spacing:-.035em}
+h1{font-size:clamp(36px,5vw,66px);margin:20px 0 24px}
+h2{font-size:clamp(26px,3.1vw,39px);margin:56px 0 18px}
+h3{font-size:22px;line-height:1.3;margin:14px 0}
+p{line-height:1.7;color:#b8c9df;max-width:72ch}
+small,summary b small{font:600 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.075em;color:var(--key)}
+a{color:var(--key);text-underline-offset:4px}
+a:hover{color:#fff}
+:focus-visible{outline:3px solid #ffcf80;outline-offset:5px}
+body>.intro{margin:0 0 42px;padding:clamp(44px,6vw,84px) 0;display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:32px;border-bottom:1px solid #263649}
+.intro h1{font-size:clamp(41px,5.3vw,70px);line-height:1.05;letter-spacing:-.055em}
+.intro em{font:italic 1.04em/1.05 Georgia,serif;color:var(--key);letter-spacing:-.05em}
+.intro p{font-size:clamp(16px,1.4vw,18px);max-width:59ch}
+.intro .art{width:100%;height:auto;color:var(--key);display:block;margin:0;max-height:320px}
+.intro .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;justify-content:flex-start}
+.intro .links a,.links a.cta,.tools button,button,input[type=search]{font-family:inherit;font-size:14px;font-weight:600;line-height:1.5;border-radius:10px;border:1px solid #344760;color:#e1eaf7;padding:11px 16px;text-decoration:none;background:#101f32}
+.intro .links a:first-child,.links a.cta,button[aria-pressed=true],.tools button[aria-pressed=true]{background:var(--key);border-color:var(--key);color:#061623}
+.intro .links a:hover,button:hover{outline:2px solid var(--key);outline-offset:3px}
+body>#projects,body>#compliance,body>#cases{padding:0;margin-top:0;border:0}
+.grid,.gallery{gap:22px;margin-top:28px}
+.grid>article,.project,.panel,body details{border:1px solid #26394e;background:#101c2d;border-radius:18px;box-shadow:none;min-width:0}
+.grid>article,.project,.panel{padding:clamp(20px,2.5vw,32px);margin-top:0}
+.project:hover,details[open]{border-color:#577692;background:#122338}
+details{margin:12px 0;padding:20px 24px}
+details summary{line-height:1.45}
+details[open]>summary{padding-bottom:12px}
+.grid>article details{border:0;background:transparent;border-radius:0;margin:6px 0}
+#cloud .grid>article{display:flex;flex-direction:column;align-items:stretch}
+#cloud .grid>article p{margin:8px 0 18px}
+#cloud .grid>article .links{margin:6px 0 15px;font-size:15px}
+#cloud h3 a{text-decoration:none}
+#cloud article[id^=azure]{border-top:2px solid #93c4ff}
+#cloud article[id^=aws]{border-top:2px solid #ffbe75}
+#cloud article[hidden],body [hidden]{display:none!important}
+.tools{gap:10px;padding:0 0 6px}
+.tools input{min-width:0;max-width:100%}
+footer{font-size:14px;margin-top:56px;padding:24px 0;gap:18px}
+@media(max-width:800px){
+body>.intro{display:block;padding:40px 0;margin-bottom:30px}
+.intro .art{display:none}
+.top .brand{width:100%;margin-bottom:7px}
+body>nav.top{gap:4px;padding:14px 0}
+.top a{font-size:13px;padding:7px 8px}
+.top a:last-child{position:absolute;right:5%;top:21px}
+.grid,.gallery{grid-template-columns:1fr;gap:16px}
+details{padding:16px}h2{margin-top:36px}
+.tools input{width:100%;flex-basis:100%}
+}
+@media(max-width:420px){.top a{padding:6px 5px;font-size:12px}body{padding-inline:16px}body .intro h1{font-size:38px}}
+}
