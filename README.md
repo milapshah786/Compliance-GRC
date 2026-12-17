@@ -23,7 +23,7 @@ The product team needed its first SOC 2 program and had no established path from
 
 As Data Protection Officer, I built the program from scratch using Vanta. I worked with technical and operations teams to define ownership, document policies, track evidence and prepare for the independent examination.
 
-The SaaS organization received its SOC 2 Type II report with zero exceptions. The client recognized the practical guidance and support throughout the engagement.
+The existing professional account reports that the SaaS organization received a SOC 2 Type II report with zero exceptions and recognized the practical guidance. The confidential examination report is not published here; this outcome has not been independently verified for the public portfolio.
 
 ## 2. NIST CSF 2.0 implementation
 
@@ -83,3 +83,7 @@ Example acceptance test: select a critical provider and trace its risk rating to
 ## More work
 
 [Tools](https://milapshah786.github.io/AI-Automation-Tools/) · [VAPT](https://milapshah786.github.io/VAPT-Portfolio/) · [AI/LLM](https://milapshah786.github.io/AI-LLM-Security-Testing/)
+
+## Expanded project library
+
+[View the detailed Compliance & GRC case studies](https://milapshah786.github.io/Compliance-GRC/#library). Each entry distinguishes original source evidence from illustrative acceptance criteria, and records control objectives, potential assessment challenges and recommended defensive resolutions. No new client results or independent retest outcomes are claimed.
